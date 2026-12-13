@@ -21,6 +21,7 @@ acx6
 adiofreak
 adrianahlee
 adriellesigler
+adrienbroner
 ads_2414
 aetherealari
 ahkk
@@ -32,6 +33,7 @@ alix-ai
 allagwa
 alqutami
 ameliadusk
+amierxo
 amouranth
 amray
 analyticvictor
@@ -100,6 +102,7 @@ binxbasilisk
 biotox
 black_driverr
 blackknate
+blade_tissho
 blakethebilder
 blame
 blamekey
@@ -158,6 +161,7 @@ cheungtzekeungchtk
 chicagowestdavis
 chickenandy
 chiliiigarlic
+chloe_irl
 chodie
 chowbabygirl
 chrisean
@@ -274,6 +278,7 @@ ffsokol
 fiesta_cs
 fireballtaco116
 fiwb
+fl0m
 flexingseal
 flexx
 flightas23
@@ -363,6 +368,7 @@ imsrtlen
 imthej4
 imzmoneymann
 infinitynp
+inlucknl
 inq
 insentos
 inthemudsports
@@ -428,6 +434,7 @@ juannjuniorr
 juggernaut
 julianjackhammer
 justdomingos
+justketh
 justkiku
 juwaniie
 jwldota
@@ -486,6 +493,7 @@ leaflit
 ledyym
 leekylo
 leemski
+letstalkblog1
 lexiex
 likistreams
 lilflexrsa
@@ -683,6 +691,7 @@ pplongisland
 pr3s5ure
 pradhan440
 pretty_guns
+primebasil
 primetime
 prsek
 pubgesports
@@ -813,6 +822,7 @@ t1369
 taemin1998
 talkswithtukay
 tanaka-tv
+taryzonn1
 taydoubleyou
 tazo
 tazo247
@@ -847,6 +857,7 @@ tjnv
 tjraip
 tjrapc
 tjrauk
+tjraxc
 tjrbetde
 tjrbetfi
 tjrbetjl
@@ -886,13 +897,16 @@ tw:0akling
 tw:150k
 tw:1slappyjack1
 tw:247loltyler1
+tw:247mausleeps
 tw:2dkiri
+tw:2lew
 tw:2thy
 tw:47nawum
 tw:4cvit
 tw:4seasonstournaments
 tw:6cyx
 tw:6pek
+tw:787prada
 tw:a1dan8992
 tw:a2guapo
 tw:a_big_koko
@@ -903,6 +917,7 @@ tw:abblebabbles
 tw:abbycakes
 tw:abdulhd
 tw:abe
+tw:aboutoliver
 tw:absoluteforcetv
 tw:abstreamin
 tw:aceofspades
@@ -918,6 +933,7 @@ tw:admiralbulldog247
 tw:adrianachechik_
 tw:advyth
 tw:aer0__
+tw:aer0plane
 tw:afrchess
 tw:agendafreetv
 tw:agentnumberone
@@ -928,6 +944,7 @@ tw:ainrun
 tw:aionjanis
 tw:airo
 tw:airokun
+tw:akame
 tw:akari
 tw:akuma
 tw:alannahh
@@ -937,6 +954,7 @@ tw:alexape
 tw:alfhilde
 tw:alfie
 tw:alicia
+tw:alinitytv247
 tw:aliythia
 tw:alkaizerx
 tw:alle
@@ -953,6 +971,7 @@ tw:alveussanctuary
 tw:alvicatee
 tw:alyska
 tw:amanthi___
+tw:amazonmusic
 tw:amishzed
 tw:ammy9
 tw:amypie
@@ -976,6 +995,7 @@ tw:antielitz
 tw:anxstasia
 tw:aozoravt
 tw:apathy
+tw:aphluentgaming
 tw:aphroditevr
 tw:aplatypuss
 tw:apollolol
@@ -1001,6 +1021,7 @@ tw:aryssa614
 tw:ashdeanna
 tw:ashires2
 tw:ashswag
+tw:asmoada
 tw:asmongold247
 tw:aspen
 tw:astralspiff
@@ -1041,12 +1062,14 @@ tw:badgecollectordrops
 tw:badgecollectors
 tw:badgedir
 tw:badgeforbadge
+tw:badgegets
 tw:badgeslibrary
 tw:badgestatus
 tw:badgetracking
 tw:badgeworld
 tw:badging247
 tw:bagginstv
+tw:bajiru_en
 tw:bananaslamjamma
 tw:bandz
 tw:banjotheuncle
@@ -1062,6 +1085,7 @@ tw:bawkbasoup
 tw:bbreadman
 tw:bbytesizedd
 tw:beakiebee
+tw:beansmcm
 tw:beardageddon
 tw:bearded_muscle
 tw:beardedblevins
@@ -1094,9 +1118,11 @@ tw:bigbeno03
 tw:bigbigmongey
 tw:bigdaddy
 tw:bigdaddygmann
+tw:bigdjghost
 tw:bigmonraph
 tw:bigram90ii
 tw:bikerush
+tw:bikinibodhi
 tw:bimten
 tw:bings
 tw:bittwizard
@@ -1167,6 +1193,7 @@ tw:caedrel247
 tw:cakejumper
 tw:cakez77
 tw:calciosub
+tw:cali_tema
 tw:californiagurl
 tw:calliecalico
 tw:calpey
@@ -1190,6 +1217,7 @@ tw:cashnastygaming
 tw:casson
 tw:castaway
 tw:catonmarz
+tw:cawcawtv
 tw:cdnthe3rd
 tw:ceb_
 tw:celerity
@@ -1228,6 +1256,7 @@ tw:chuck3337100
 tw:cind
 tw:ciri
 tw:citaram
+tw:cjshiz
 tw:cjya
 tw:clammy
 tw:clarawrrxd
@@ -1258,6 +1287,7 @@ tw:cooldee__
 tw:coolestjonas
 tw:cooper
 tw:cope
+tw:coreadmin
 tw:coreano
 tw:coreydarbo
 tw:corgicam
@@ -1276,6 +1306,7 @@ tw:credard
 tw:cringealarm
 tw:cringer
 tw:crisheroes
+tw:cristal_asmr
 tw:crittervision
 tw:crixvibez
 tw:crokeyz
@@ -1284,6 +1315,7 @@ tw:crownie_lol
 tw:cruisetipstv
 tw:crunchysunflower
 tw:crunk_muffin
+tw:crymelt
 tw:cuitip
 tw:curly
 tw:curve1x
@@ -1293,6 +1325,7 @@ tw:cvnka
 tw:cxnzor
 tw:cyberdesecrator
 tw:cyborgangel
+tw:czanee
 tw:dafran
 tw:dafranvods
 tw:daggoth03
@@ -1306,6 +1339,7 @@ tw:dang88
 tw:dantes
 tw:danucd
 tw:daopa
+tw:dapr
 tw:darkrjota021
 tw:darthmicrotransaction
 tw:dashducks
@@ -1325,6 +1359,7 @@ tw:deathlyill
 tw:decu
 tw:deebeegeek
 tw:deemonrider
+tw:deggy
 tw:deisik
 tw:delaney
 tw:deltaforcegameofficial
@@ -1335,6 +1370,7 @@ tw:demu
 tw:dendi
 tw:denimblue7
 tw:denzhy
+tw:derbysaren
 tw:derek_macintyre
 tw:desiheat
 tw:desmondpilak
@@ -1359,6 +1395,7 @@ tw:disguisedtoast
 tw:dishsoap
 tw:djchopper
 tw:djcquence
+tw:djoka
 tw:djunreal
 tw:dochihs
 tw:doctorbenjy
@@ -1383,6 +1420,8 @@ tw:drututt
 tw:ds_lily
 tw:dtox
 tw:ducksauce
+tw:dudley
+tw:duende_games777
 tw:dunc
 tw:dungeonbundy
 tw:dunkorslam
@@ -1392,6 +1431,7 @@ tw:dyarikku
 tw:dynouh
 tw:dzukill
 tw:eamarvel
+tw:eastahh
 tw:ecdycis
 tw:eclxpsxe_
 tw:ecto
@@ -1417,6 +1457,8 @@ tw:elite500
 tw:ellenviking
 tw:elly
 tw:elmagus
+tw:elodiieplays
+tw:eltk
 tw:elvemage59
 tw:elysa
 tw:emaerya
@@ -1427,6 +1469,7 @@ tw:emiru247
 tw:emonea
 tw:emongg
 tw:emoriankorax
+tw:emptyxxxsol
 tw:empyriangaming
 tw:endyd20
 tw:energy_base
@@ -1502,6 +1545,7 @@ tw:firedragon_95
 tw:firie57
 tw:firsttourguardsman
 tw:fk_knight
+tw:flambass
 tw:flamuu
 tw:flareycs
 tw:flashforce
@@ -1530,6 +1574,7 @@ tw:frontalpanda
 tw:froob
 tw:frost_
 tw:frostadamus
+tw:fubarbundy
 tw:fubgun
 tw:fufu
 tw:furball_farm
@@ -1549,6 +1594,7 @@ tw:gatto
 tw:gavinplaysitall
 tw:gcrock6
 tw:gdolphn
+tw:gearjammer302606
 tw:generalandrews
 tw:gennci
 tw:geoguessr
@@ -1564,6 +1610,8 @@ tw:ghosty
 tw:ghostycrazy_
 tw:ghouly
 tw:giantwaffle
+tw:giato
+tw:gingarella
 tw:gingerperks
 tw:gingitv
 tw:gioladddz
@@ -1595,6 +1643,7 @@ tw:greekgodx
 tw:gremloe
 tw:grian
 tw:grimm
+tw:grit_warrior
 tw:grizzy
 tw:grubby
 tw:grumbul
@@ -1605,6 +1654,7 @@ tw:gudsontrade
 tw:gustav_mannfred
 tw:guythatdies
 tw:guzu
+tw:habibi_intelligence
 tw:hackingnoisess
 tw:hadi_ow
 tw:hannahsayce
@@ -1653,16 +1703,21 @@ tw:hwades
 tw:hyaecynth
 tw:hydramist
 tw:hyliandescent
+tw:hyperrattv
 tw:hypnoshark
 tw:iamghost1987
 tw:iampopularstranger
+tw:iboilerup
 tw:icemanisaac
+tw:icetrixxxx
 tw:icyrayne
+tw:idarkjoker_bs
 tw:iddqd
 tw:iferangle
 tw:iflynn
 tw:iino
 tw:ikidelzorro
+tw:ikonic
 tw:ikumi
 tw:im_dontai
 tw:imaqtpie
@@ -1690,6 +1745,7 @@ tw:its_bitz
 tw:its_practical_magic
 tw:itsdeepz__
 tw:itsjxin
+tw:itskxtlyn
 tw:itsparadoxe
 tw:itsspoit
 tw:itzmaxiq
@@ -1709,6 +1765,7 @@ tw:jahnkee
 tw:jahquezz365
 tw:jakeydavies
 tw:jakeytv
+tw:jankoostv
 tw:jankos
 tw:janooobi
 tw:jardier
@@ -1747,6 +1804,7 @@ tw:jojosaysbreee
 tw:joka
 tw:jonahbirch
 tw:jonathanong
+tw:jordan_aoe
 tw:jorunnav
 tw:josepao1o
 tw:joshimuz
@@ -1794,12 +1852,14 @@ tw:kass
 tw:kat_cs
 tw:katerena
 tw:katevolved
+tw:katha
 tw:katie
 tw:kattycore
 tw:kavaitsu
 tw:kayjii
 tw:kaylonerare
 tw:kayrison4
+tw:kaystar
 tw:kbpayso
 tw:keanelol
 tw:keeanolookalike
@@ -1851,6 +1911,7 @@ tw:kraez
 tw:kragiee
 tw:kredbic
 tw:kreekcraft
+tw:kreyg
 tw:kritikal
 tw:kukkikaze
 tw:kumamonster
@@ -1870,6 +1931,7 @@ tw:kyze4tf
 tw:la4awale
 tw:lacari
 tw:lacari247
+tw:lacyoffline_
 tw:lady_v3ng3ance
 tw:lame
 tw:lamic999
@@ -1900,6 +1962,7 @@ tw:lesugamez
 tw:lethalfrag
 tw:lewisaoe
 tw:lewnabun
+tw:lewnabunrerun
 tw:lexiav
 tw:lexivt
 tw:leyzargamingviews
@@ -1913,7 +1976,9 @@ tw:lilaggy
 tw:lilah
 tw:lilimvixen
 tw:lilsimsie
+tw:lilylxla
 tw:lilypichu
+tw:lilyvelour
 tw:limealicious
 tw:limmy
 tw:linkus7
@@ -1966,11 +2031,13 @@ tw:lumituber
 tw:lunateac
 tw:luxiegames
 tw:lvndmark
+tw:lvthalo
 tw:lycommit
 tw:lyesval
 tw:lyric
 tw:m0xyy
 tw:m3lee_live
+tw:mace
 tw:madamediablo
 tw:maddogsleague
 tw:magicmagytv
@@ -2000,6 +2067,7 @@ tw:markeloff
 tw:marsfrmcle
 tw:marvelrivals_emea
 tw:marymaybe
+tw:masamitzu
 tw:mashad4
 tw:mathil1
 tw:mattp1tommy
@@ -2008,6 +2076,7 @@ tw:mavgx
 tw:max_fewtrell
 tw:maxbenecke
 tw:maxgamingfps
+tw:maxggs
 tw:maximarex05
 tw:maximum
 tw:maxphylax
@@ -2027,9 +2096,11 @@ tw:mekuna
 tw:mel2solid
 tw:melichuchu
 tw:melina
+tw:melinks_
 tw:melisae
 tw:melxfrost
 tw:membtv
+tw:memejunk0x
 tw:merpperoni
 tw:merryweather
 tw:methodz
@@ -2037,6 +2108,7 @@ tw:meuyou1
 tw:mews
 tw:mhud
 tw:miashanti
+tw:michi
 tw:midbeast
 tw:midnightsumo
 tw:miffoo
@@ -2050,9 +2122,11 @@ tw:minchu3150
 tw:minimini352
 tw:minosura
 tw:minpojke
+tw:minty_
 tw:mira
 tw:mira_irl
 tw:miramayheme
+tw:mirayogax
 tw:mirenoasmr
 tw:mirlol
 tw:mirukuforce
@@ -2095,8 +2169,10 @@ tw:moons
 tw:morgausse
 tw:moritzloehner
 tw:morseyyt
+tw:mortdog
 tw:movingwithmat
 tw:moxsy
+tw:mrdrakezilla
 tw:mrekk
 tw:mrgibbon
 tw:mrgm
@@ -2154,6 +2230,7 @@ tw:neongutz
 tw:nephtanica
 tw:nerdragefred
 tw:neversink
+tw:nevoy
 tw:newtype
 tw:newtypebtw
 tw:niamocha
@@ -2172,6 +2249,8 @@ tw:nikontheline
 tw:ninadaddyisback
 tw:ninedy
 tw:ninja
+tw:ninjajessica
+tw:ninkey
 tw:nintendesi
 tw:nirv
 tw:nitenightkid
@@ -2220,6 +2299,7 @@ tw:olesyaliberman
 tw:ollie2313
 tw:ollybot
 tw:olofmeister
+tw:omnivorex
 tw:onecrazymonkeh
 tw:onepiececardgamecentral
 tw:onepumpwillie
@@ -2248,12 +2328,14 @@ tw:panataoff
 tw:panicharvester
 tw:panvtuber
 tw:paranoidpixi3_za
+tw:pathofky
 tw:patstaresat
 tw:patty
 tw:paybae
 tw:payo
 tw:peach
 tw:peachmilky
+tw:peakfighterr
 tw:peaky5
 tw:pearlescentmoon
 tw:pedrohz
@@ -2277,12 +2359,14 @@ tw:phdj_harmacist
 tw:philza
 tw:phoebewitte
 tw:phoibes
+tw:phuzzybond
 tw:piapiufo
 tw:picco
 tw:pieface23
 tw:piggyxdd
 tw:pikau
 tw:pilavpowa
+tw:pinity
 tw:pinkwardlol
 tw:pinnkpawz
 tw:piratehempress
@@ -2293,6 +2377,8 @@ tw:plashaa
 tw:playitshady
 tw:playoverwatch
 tw:playzoneup
+tw:ploomet
+tw:pluggatron
 tw:poeguy007
 tw:pokelawls
 tw:pokelawls247
@@ -2310,6 +2396,7 @@ tw:pontussj
 tw:posty
 tw:potatohime
 tw:powdur
+tw:pr6spr
 tw:preachlfw
 tw:prefoxfox
 tw:princeraso
@@ -2318,6 +2405,7 @@ tw:proper
 tw:proplays
 tw:prospering
 tw:prxf0rsaken
+tw:pryta_
 tw:psherotv
 tw:psp1g
 tw:psyche
@@ -2353,6 +2441,7 @@ tw:r4t_tv
 tw:raasclark
 tw:rachelkay
 tw:rachtaz
+tw:rafiretv
 tw:raidergo
 tw:raidergo247
 tw:rain_dynasty
@@ -2373,13 +2462,16 @@ tw:rdcwaitingroom_
 tw:rdulive
 tw:reallyreallylongathon
 tw:realzgonglitch
+tw:reaperky7
 tw:redviles
+tw:reemknocks
 tw:reimi
 tw:rekkles
 tw:rencognito
 tw:rendogtv
 tw:renniesaurus
 tw:renyan
+tw:renzalations
 tw:reqvam
 tw:retroislandgaming
 tw:retrolongplay
@@ -2400,6 +2492,7 @@ tw:rinalucsper
 tw:rinbanana
 tw:rinorcs2
 tw:rinoryyy
+tw:riqqeloff
 tw:risa8bit
 tw:rklion01
 tw:rob2628
@@ -2407,6 +2500,7 @@ tw:robbaz
 tw:robcdee
 tw:rocketleaguedrops247
 tw:rocketleaguedropsrewards
+tw:rocketvz
 tw:rockonater
 tw:rodrigomuller
 tw:roguepringle
@@ -2416,18 +2510,21 @@ tw:rollercoin_com
 tw:roni
 tw:ronin
 tw:rookang
+tw:roomy
 tw:roosterpb
 tw:rosaberry__
 tw:rosannatxt
 tw:rosonerics2
 tw:rossfro
 tw:rotterdam08
+tw:rpglimitbreak
 tw:rprx
 tw:rtgame
 tw:rubee
 tw:ruetoo
 tw:ruflesscat
 tw:rustybone5
+tw:rykomastery_
 tw:rynenzo
 tw:s0mcs
 tw:s_y_n_a
@@ -2450,6 +2547,8 @@ tw:santipulgaz
 tw:santizap
 tw:sap7__
 tw:sarahjane
+tw:sarconius
+tw:sarenewild
 tw:sargetwo
 tw:saruei
 tw:saski
@@ -2481,12 +2580,14 @@ tw:serroh
 tw:seth_kills
 tw:setsuko
 tw:sevensins
+tw:shaco_mid_lane
 tw:shad3less
 tw:shadybunny
 tw:shammxgod
 tw:shanks_ttv
 tw:shaunadewit
 tw:shawrey_
+tw:shayken_notstirred
 tw:sheefgg
 tw:shenpai
 tw:sheronwolf67
@@ -2496,6 +2597,7 @@ tw:shinzontv
 tw:shipbroman
 tw:shirahiko
 tw:shivfps
+tw:shlumbiz
 tw:shobek
 tw:shoop
 tw:shotz
@@ -2580,6 +2682,7 @@ tw:spamfish
 tw:spammiej
 tw:spear_shot
 tw:spear_shot247
+tw:spectate_thebaus
 tw:spicysushi_poe
 tw:spicyuuu
 tw:spidmmo
@@ -2595,6 +2698,7 @@ tw:ssanolive
 tw:ssohpkc
 tw:stack_101
 tw:staggiez
+tw:stahlpala
 tw:stal
 tw:stalkerchic
 tw:star0chris
@@ -2633,26 +2737,32 @@ tw:sunni
 tw:sunnys
 tw:sunset_na
 tw:sunshinebread
+tw:supercatkei
 tw:supergg
 tw:superjj
+tw:supersweetlucas
 tw:supertf
 tw:suppress
 tw:surafps
 tw:suzy
 tw:suzy_247
 tw:sven
+tw:sw7gcs
 tw:swagg
 tw:swaggersouls
 tw:sweetdreams
 tw:sweetily
 tw:swehyt
 tw:swight
+tw:swizzmb
 tw:symfuhny
 tw:synderen
 tw:syndicate
 tw:sypherpk
 tw:syrmagaming
 tw:t90official
+tw:takestachh
+tw:takoronron
 tw:taliesinandevitel
 tw:tamivhf
 tw:tarpor
@@ -2676,11 +2786,14 @@ tw:tfblade
 tw:tgg_gta
 tw:tgltn
 tw:th3discourse
+tw:th4tgamerchick
 tw:thaqil
 tw:tharixer
 tw:the_happy_hob
+tw:theb
 tw:thebadguyy_
 tw:thebarbiegamer_
+tw:thebrynnbot
 tw:theburntpeanut_247
 tw:thechichallenge
 tw:thedarklaw
@@ -2711,10 +2824,12 @@ tw:thinkerbella
 tw:thio
 tw:thisistommckay
 tw:thomb
+tw:thorin
 tw:thorlar
 tw:threadguy
 tw:ticklemepink
 tw:ticklemepink_247
+tw:tig3r_hoods
 tw:tigz
 tw:tiller
 tw:tiltedwinnie
@@ -2755,7 +2870,9 @@ tw:trucker_dylan
 tw:tsubunnii
 tw:tubbo
 tw:twickel
+tw:twisterdrops
 tw:twistiet
+tw:twitchplayspokemon
 tw:twoangrygamerstv
 tw:tynkaa
 tw:typicalgamer
@@ -2806,6 +2923,7 @@ tw:vlbvtrs
 tw:vnceofficial
 tw:voll
 tw:vombuz
+tw:vomfee2
 tw:voodoo_248
 tw:vortrox
 tw:vote4waifus
@@ -2835,10 +2953,12 @@ tw:weegee
 tw:weqend
 tw:westham
 tw:whaazz
+tw:whambas
 tw:whyandr3w
 tw:whyandr3wvods
 tw:widdz
 tw:widega_
+tw:wildcherrytv
 tw:wilhelminafrost
 tw:wilko
 tw:willerz
@@ -2858,6 +2978,7 @@ tw:wtfslump
 tw:wudijo
 tw:wxltzy
 tw:x5_pig
+tw:x_thundercat6_x
 tw:xaeela
 tw:xalisa
 tw:xbcrafted
@@ -2884,6 +3005,7 @@ tw:y_0na
 tw:yaayoo_game
 tw:yadchiro
 tw:yakov
+tw:yangmusicofficial
 tw:ydcb
 tw:yellowhat
 tw:yeo_ul
@@ -2891,6 +3013,7 @@ tw:yinsu
 tw:yllchezz
 tw:ymav_v08
 tw:yoclesh
+tw:yodeston
 tw:yogscast
 tw:yojosherino
 tw:yoon_froggy
@@ -2898,6 +3021,7 @@ tw:youmadsin
 tw:youney
 tw:yoyosavagemike
 tw:ytlobosgoloco
+tw:yueri
 tw:yuggie_tv
 tw:yugi2x
 tw:yugioffline
@@ -2909,6 +3033,7 @@ tw:yumi
 tw:yuni
 tw:yurikasdorp
 tw:yuukikoubyou
+tw:yverrr
 tw:ywuria
 tw:yxngstxr
 tw:za1n
@@ -2935,6 +3060,7 @@ tw:ziphora
 tw:ziqoftw
 tw:zizaran
 tw:zmok
+tw:zoil
 tw:zonesama
 tw:zoodle
 tw:zoomaa
@@ -2945,6 +3071,7 @@ tw:zylice
 tw:zyro
 twigggs
 twinsirl
+twotonels
 tylerrussell
 tylervsearth
 tyra
